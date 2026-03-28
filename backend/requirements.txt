@@ -1,0 +1,11 @@
+cd crm-system/backend
+python -m pip install flask flask-cors groq
+```
+
+**2. `Agent.jsx` — make sure it's saved at the right path:**
+```
+crm-system/
+└── frontend/
+    └── src/
+        └── pages/
+            └── Agent.jsx  ✅
