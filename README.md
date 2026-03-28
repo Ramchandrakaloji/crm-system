@@ -3,7 +3,7 @@
 A Customer Relationship Management system integrated with WooCommerce, powered by Agentic AI.
 
 ## Demo Video
-[Click here to watch the demo video](link-to-your-video)
+[[Click here to watch the demo video]](https://drive.google.com/file/d/1XSawnvIIYJ_cahyYPDUSYwX3y7V_RxsJ/view?usp=sharing, https://drive.google.com/file/d/1nzlgatCVjABc8F6eFxTC39SenKerfPIh/view?usp=sharing)
 
 ## Features
 - Customer data management with status tracking
